@@ -1,4 +1,4 @@
-import dotenv from 'dotenv/config';
+import dotenv from 'dotenv';
 import express from 'express';
 import { db } from './db/db.config.js';
 
@@ -6,7 +6,7 @@ import { db } from './db/db.config.js';
 dotenv.config();
 
 const app = express();
-const port = process.env.PORT || 3788;
+const port = process.env.PORT || 3799;
 
 
 
