@@ -1,12 +1,16 @@
 import dotenv from 'dotenv';
 import express from 'express';
 import { db } from './db/db.config.js';
+import { mainRouter } from './src/api/routes.js';
 
 
 dotenv.config();
 
 const app = express();
 const port = process.env.PORT || 3799;
+
+app.use(express.json());
+app.use('/api', mainRouter);
 
 
 
